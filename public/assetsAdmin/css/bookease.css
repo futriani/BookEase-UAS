@@ -1,0 +1,24 @@
+
+/* ==========================================
+   BOOKEASE - CUSTOM COLOR PALETTE
+   Adaptasi Design System SiPerdu
+   ========================================== */
+
+:root {
+    --bs-body-bg: #F7FAFE;
+
+    --brand-forest-dark: #142D4E;
+    --brand-forest-medium: #315F91;
+    --brand-forest-light: #315F91;
+
+    --brand-lime: #DCEBFA;
+    --brand-lime-hover: #C5DDF5;
+    --brand-lime-translucent: rgba(49, 95, 145, 0.15);
+
+    --text-main: #142D4E;
+    --text-muted-green: #64748B;
+    --text-sidebar-muted: #B8C9DC;
+
+    --card-background: #FFFFFF;
+    --border-light: #E2EAF3;
+}
