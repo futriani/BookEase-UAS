@@ -150,6 +150,7 @@
 
     </div>
 
+    
     {{-- Pagination --}}
     <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3">
 
@@ -159,10 +160,116 @@
             dari {{ $bukus->total() }} data buku.
         </small>
 
-        {{ $bukus->links() }}
+        {{ $bukus->withQueryString()->links('pagination::bootstrap-5') }}
 
     </div>
 
+
 </div>
+
+
+
+<style>
+/* Font utama halaman */
+.container-fluid {
+    font-family: "sans serif", Times, serif;
+    font-size: 15px;
+}
+
+/* Tabel buku */
+.table-buku {
+    width: 100%;
+    min-width: 900px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-family: "sans serif", Times, serif;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Header tabel */
+.table-buku thead th {
+    background-color: #edf1f5;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    padding: 13px 9px;
+}
+
+/* Isi tabel */
+.table-buku tbody td {
+    padding: 12px 10px;
+    vertical-align: middle;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+}
+
+/* Lebar kolom */
+.table-buku th:nth-child(1),
+.table-buku td:nth-child(1) {
+    width: 5%;
+    text-align: center;
+}
+
+.table-buku th:nth-child(2),
+.table-buku td:nth-child(2) {
+    width: 19%;
+}
+
+.table-buku th:nth-child(3),
+.table-buku td:nth-child(3) {
+    width: 15%;
+}
+
+.table-buku th:nth-child(4),
+.table-buku td:nth-child(4) {
+    width: 13%;
+}
+
+.table-buku th:nth-child(5),
+.table-buku td:nth-child(5) {
+    width: 14%;
+}
+
+.table-buku th:nth-child(6),
+.table-buku td:nth-child(6) {
+    width: 10%;
+    text-align: center;
+}
+
+.table-buku th:nth-child(7),
+.table-buku td:nth-child(7) {
+    width: 8%;
+    text-align: center;
+}
+
+.table-buku th:nth-child(8),
+.table-buku td:nth-child(8) {
+    width: 16%;
+    text-align: center;
+}
+
+/* Tombol aksi */
+.table-buku td:last-child .btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form pencarian */
+.container-fluid input,
+.container-fluid button,
+.container-fluid a {
+    font-family: "sans serif", Times, serif;
+}
+
+/* Tampilan responsif */
+.table-responsive {
+    overflow-x: auto;
+}
+</style>
 
 @endsection

@@ -19,6 +19,8 @@ class DetailPeminjaman extends Model
         'status',
         'jumlah_perpanjangan',
         'diperpanjang_pada',
+        'status_perpanjangan',
+        'tanggal_pengajuan_perpanjangan',
     ];
 
     // Mengatur tipe data saat mengambil data dari database
@@ -29,6 +31,7 @@ class DetailPeminjaman extends Model
             'tanggal_kembali' => 'date',
             'jumlah_perpanjangan' => 'integer',
             'diperpanjang_pada' => 'datetime',
+            'tanggal_pengajuan_perpanjangan' => 'datetime',
         ];
     }
 

@@ -181,7 +181,7 @@
         <div class="dropdown ms-2">
           <button class="navbar-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
             aria-expanded="false" id="profile-dropdown">
-            <img src="{{ asset('assetsAdmin/images/avatar.png') }}" alt="Profile Image" class="navbar-profile-img">
+            <img src="{{ asset('assetsAdmin/images/propile.jpeg') }}" alt="Profile Image" class="navbar-profile-img">
             <span class="navbar-profile-name d-none d-md-inline">{{ Auth::user()->name }}</span>
             <i class="bi bi-chevron-down navbar-profile-caret"></i>
           </button>
@@ -222,7 +222,8 @@
     </div>
     <!-- END: Blank Page Content Area -->
 
-    <!-- START: Footer BookEase -->
+    
+<!-- START: Footer BookEase -->
 <footer class="footer-custom">
 
     <!-- Footer Left -->
@@ -236,28 +237,6 @@
         <span class="footer-copy">
             &copy; 2026 BookEase. Sistem Informasi Peminjaman Buku Perpustakaan.
         </span>
-    </div>
-
-    <!-- Footer Right -->
-    <div class="footer-right">
-        <ul class="footer-links">
-
-            <li>
-                <span class="footer-link">Perpustakaan Digital</span>
-            </li>
-
-            <li>
-                <span class="footer-link">BookEase</span>
-            </li>
-
-            <li>
-                <span class="footer-link">
-                    <i class="bi bi-check-circle-fill text-success"></i>
-                    Sistem Aktif
-                </span>
-            </li>
-
-        </ul>
     </div>
 
 </footer>

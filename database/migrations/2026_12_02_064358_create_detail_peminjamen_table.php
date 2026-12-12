@@ -19,7 +19,7 @@ return new class extends Migration
                   ->restrictOnDelete();                     // Mencegah transaksi dihapus jika masih memiliki detail
 
             $table->foreignId('buku_id')            // Kolom relasi ke tabel buku
-                  ->constrained('buku')             // Menghubungkan ke kolom id tabel buku
+                  ->constrained('buku')             // ini untuk Menghubungkan ke kolom id tabel buku
                   ->restrictOnDelete();             // Mencegah buku dihapus jika masih tercatat dalam detail peminjaman
 
             $table->date('tanggal_jatuh_tempo')->nullable();        // Batas waktu pengembalian (diisi setelah disetujui)

@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class AdminSeeder extends Seeder
 {
@@ -12,12 +13,15 @@ class AdminSeeder extends Seeder
      */
     public function run(): void
     {
-        User::create([
-            'name' => 'Admin BookEase',
-            'email' => 'admin@bookease.com',
-            'password' => 'admin123',
-            'role' => 'admin',
-
-        ]);
+        User::firstOrCreate(
+            [
+                'email' => 'admin@bookease.com',
+            ],
+            [
+                'name' => 'Admin BookEase',
+                'password' => Hash::make('admin123'),
+                'role' => 'admin',
+            ]
+        );
     }
 }

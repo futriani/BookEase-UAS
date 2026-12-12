@@ -14,11 +14,15 @@ class BukuController extends Controller
     {
         $bukus = Buku::with('kategori')
             ->when($request->search, function ($query, $search) {
-                $query->where('judul', 'like', "%{$search}%")
-                      ->orWhere('penulis', 'like', "%{$search}%");
-            })
-            ->latest()
-            ->paginate(10);
+                $query->where(function ($q) use ($search) {
+
+            $q->where('judul', 'like', "%{$search}%")
+              ->orWhere('penulis', 'like', "%{$search}%");
+
+        });
+    })
+    ->latest()
+    ->paginate(10);
 
         return view('admin.buku.index', compact('bukus'));
     }
@@ -39,7 +43,7 @@ class BukuController extends Controller
             'judul' => 'required|string|max:150',
             'penulis' => 'required|string|max:100',
             'penerbit' => 'required|string|max:100',
-            'tahun_terbit' => 'required|integer|min:1000|max:9999',
+            'tahun_terbit' => 'required|integer|min:1901|max:2155',
             'stok' => 'required|integer|min:0',
             'gambar' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
             'deskripsi' => 'nullable|string',
@@ -73,7 +77,7 @@ class BukuController extends Controller
             'judul' => 'required|string|max:150',
             'penulis' => 'required|string|max:100',
             'penerbit' => 'required|string|max:100',
-            'tahun_terbit' => 'required|integer|min:1000|max:9999',
+            'tahun_terbit' => 'required|integer|min:1901|max:2155',
             'stok' => 'required|integer|min:0',
             'gambar' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
             'deskripsi' => 'nullable|string',
