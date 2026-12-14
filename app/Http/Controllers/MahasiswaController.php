@@ -32,7 +32,7 @@ class MahasiswaController extends Controller
     /**
      * Menampilkan katalog buku.
      */
-    public function katalog(Request $request)
+    public function katalog(Request $request)               //baris ini membuat fungsi katalog yang dapat menerima permintaan dari pengguna.
     {
         $bukus = Buku::with('kategori')
             ->when($request->search, function ($query, $search) {
@@ -42,7 +42,7 @@ class MahasiswaController extends Controller
                 });
             })
             ->latest()
-            ->paginate(12);
+            ->paginate(8);
 
         return view('mahasiswa.katalog.index', compact('bukus'));
     }

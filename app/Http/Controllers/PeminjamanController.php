@@ -135,9 +135,6 @@ class PeminjamanController extends Controller
     }
 
     /**
-     * Memproses pengembalian buku.
-     */
-    /**
      * Menampilkan daftar buku yang sedang dipinjam.
      */
     public function pengembalian()
